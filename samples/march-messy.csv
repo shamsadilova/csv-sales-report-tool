@@ -1,0 +1,10 @@
+order_id,date,product,region,quantity,unit_price
+C-3001,2024-03-02,Mechanical Keyboard,Lisbon,1,89.90
+,2024-03-03,Monitor 24 IPS,Porto,1,139.00
+C-3003,not-a-date,USB-C Cable,Lisbon,5,12.90
+C-3004,2024-03-05,SSD 1TB,Faro,many,74.00
+C-3005,2024-03-06,Wireless Mouse,Lisbon,0,29.50
+C-3006,2024-03-07,,Lisbon,2,29.50
+C-3001,2024-03-08,Mechanical Keyboard,Lisbon,1,89.90
+
+C-3008,2024-03-10,Monitor 27 QHD,Braga,1,249.00

@@ -1,0 +1,7 @@
+Order ID,Sale Date,Item,region,Qty,Unit Price,ccy
+B-2001,01/02/2024,Mechanical Keyboard,Lisbon,3,89.90,EUR
+B-2002,03.02.2024,Wireless Mouse,Madrid,5,29.50,EUR
+B-2003,2024-02-07,Monitor 24 IPS,Lisbon,2,139.00,USD
+B-2004,2024-02-09,USB-C Cable,Porto,20,12.90,EUR
+B-2005,2024-02-12,SSD 1TB,London,4,74.00,GBP
+B-2006,2024-02-14,Wireless Mouse,Lisbon,2,"29,50 EUR",EUR
